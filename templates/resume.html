@@ -4,36 +4,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Resume</title>
-    <link rel="stylesheet" href="/static/style.css">
+    <title>{{ name }}'s Resume</title>
+   <link rel="stylesheet" href="/static/style.css">>
 </head>
 
 <body>
     <div class="resume-container">
         <header>
-            <h1>Hanzla Husain</h1>
-            <p>Web Developer | hanzlahusain2013@gmail.com | +91 7007564139</p>
+            <h1>{{ name }}</h1>
+            <p>{{ email }} | {{ phone }}</p>
         </header>
 
         <section class="education">
             <h2>Education</h2>
-            <ul>
-                <li>B.Sc in Computer Science - Cambridge University (2018-2022)</li>
-            </ul>
+            <p>{{ education }}</p>
         </section>
 
         <section class="experience">
             <h2>Experience</h2>
-            <ul>
-                <li>Frontend Developer at Amazon Company (2022-Present)</li>
-            </ul>
+            <p>{{ experience }}</p>
         </section>
 
         <section class="skills">
             <h2>Skills</h2>
-            <p>HTML, CSS, JavaScript, Python, Flask</p>
+            <p>{{ skills }}</p>
         </section>
     </div>
 </body>
 
 </html>
+
